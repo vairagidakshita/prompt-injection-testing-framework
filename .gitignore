@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+reports/*.html
+!reports/.gitkeep
+.env
+*.egg-info/
+.venv/
+venv/
